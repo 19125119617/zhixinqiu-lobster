@@ -6,7 +6,7 @@
     android:orientation="vertical">
 
     <!-- Toolbar -->
-    <com.apk.claw.android.widget.CommonToolbar
+    <com.zhixinqiulong.android.widget.CommonToolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="44pt" />
@@ -23,14 +23,14 @@
             android:paddingVertical="8pt">
 
             <!-- 模型分组 -->
-            <com.apk.claw.android.widget.MenuGroup
+            <com.zhixinqiulong.android.widget.MenuGroup
                 android:id="@+id/modelGroup"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8pt" />
 
             <!-- 通道分组 -->
-            <com.apk.claw.android.widget.MenuGroup
+            <com.zhixinqiulong.android.widget.MenuGroup
                 android:id="@+id/channelGroup"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content" />

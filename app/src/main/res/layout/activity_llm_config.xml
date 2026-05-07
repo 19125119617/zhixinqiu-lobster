@@ -6,7 +6,7 @@
     android:background="@color/colorBgSecondary"
     android:orientation="vertical">
 
-    <com.apk.claw.android.widget.CommonToolbar
+    <com.zhixinqiulong.android.widget.CommonToolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="56pt" />
@@ -131,7 +131,7 @@
                     android:textSize="15pt" />
             </androidx.cardview.widget.CardView>
 
-            <com.apk.claw.android.widget.KButton
+            <com.zhixinqiulong.android.widget.KButton
                 android:id="@+id/btnSave"
                 android:layout_width="match_parent"
                 android:layout_height="48pt"

@@ -12,7 +12,7 @@ plugins {
 
 
 android {
-    namespace = "com.apk.claw.android"
+    namespace = "com.zhixinqiulong.android"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -32,7 +32,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.apk.claw.android"
+        applicationId = "com.zhixinqiulong.android"
         minSdk = 28
         targetSdk = 36
         versionCode = 2

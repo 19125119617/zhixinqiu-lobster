@@ -5,7 +5,7 @@
     android:orientation="vertical">
 
     <!-- Toolbar -->
-    <com.apk.claw.android.widget.CommonToolbar
+    <com.zhixinqiulong.android.widget.CommonToolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="56pt" />

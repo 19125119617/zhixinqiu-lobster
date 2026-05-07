@@ -1,4 +1,4 @@
-# ApkClaw
+# 智芯球龙虾 (ZhixinQiuLong)
 
 [中文文档](README_CN.md)
 
